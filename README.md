@@ -34,7 +34,7 @@ name is the heading above it (for example `macsmc_battery-isa-0000` or
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/<your-name>/AppleSilicon-watts.git --enable
+omarchy plugin add https://github.com/HuevoDeMono/AppleSilicon-watts.git --enable
 ```
 
 `--enable` asks where to put the widget; pick a section such as `centerEnd`.
