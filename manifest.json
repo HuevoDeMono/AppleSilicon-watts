@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "AppleSilicon-watts",
+  "name": "AppleSilicon-watts",
+  "version": "1.0.0",
+  "author": "AppleSilicon-watts contributors",
+  "license": "MIT",
+  "description": "Live Apple Silicon battery power draw on the Omarchy bar, read from sensors",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "AppleSilicon-watts",
+    "description": "Live battery power draw in watts, sampled from sensors",
+    "category": "Power",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
