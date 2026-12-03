@@ -2,7 +2,7 @@
 
 A bar widget for the Omarchy bar that shows live power draw read from
 [`lm_sensors`](https://github.com/lm-sensors/lm-sensors). On an Apple Silicon
-MacBook running Asahi Linux it reads the `macsmc_battery` chip and shows the
+MacBook running Omarchy Linux it reads the `macsmc_battery` chip and shows the
 battery's charge/discharge power; any hwmon chip that reports a `powerN` line
 works too.
 
